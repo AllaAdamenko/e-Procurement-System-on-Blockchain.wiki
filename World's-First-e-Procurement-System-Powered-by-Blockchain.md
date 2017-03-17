@@ -48,3 +48,5 @@ Activities - the document consists of the following parts:
 1.6. PR strategy of development - references
 
 
+![test](https://ibb.co/kAp4Tv)
+
