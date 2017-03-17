@@ -77,6 +77,11 @@ document draft validation with third parties
 1.6. PR strategy of development - references
 
 
+In the blockchain, assets are held by the owners of private keys, the cryptographic ‘identity’ created when a user first registers for the blockchain. The title deeds and identity documents proving ownership do not themselves need to be stored on the blockchain.
+
+Demonstrating data ownership without revealing actual data: You can publicly reveal the digest and if conflict arises you can prove you had the data that generates the digest. Useful for copyrighted material, patents, etc.
+Document time stamping: You can prove certain data exists at a certain moment of time, certifying the existence of your document without the need of a central authority.
+Checking for document integrity: If you store a proof for your document and later re-upload it, the system will only recognize it if it is completely and fully the same document. The slightest change, and we'll recognize it is different, giving you the security that certified data can't be changed.
 
 ![](https://image.ibb.co/io94Tv/46.png)
 ![](https://image.ibb.co/gBcDMF/IDP_3.png)
