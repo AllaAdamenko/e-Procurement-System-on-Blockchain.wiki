@@ -1,4 +1,4 @@
-![](https://image.ibb.co/io94Tv/46.png)Welcome to the e-Procurement-System-on-Blockchain wiki!
+Welcome to the e-Procurement-System-on-Blockchain wiki!
 
 eProcurements - Prozorro
 
@@ -47,5 +47,6 @@ Activities - the document consists of the following parts:
 
 1.6. PR strategy of development - references
 
+![](https://image.ibb.co/io94Tv/46.png)
 ![](https://image.ibb.co/gBcDMF/IDP_3.png)
 ![](https://image.ibb.co/b5D9va/IDP_4.png)
