@@ -43,9 +43,9 @@ The project team of experts consists of international and Ukrainian professional
 
 Activities - the document consists of the following parts:
 
-1.1. Present situation on Ukraine’s government procurement market
+**1.1. Present situation on Ukraine’s government procurement market**
 
-1.2. Situation analysis: 
+**1.2. Situation analysis: **
 identification and prioritization of interested parties
 initial problem analysis (collection, validation, prioritization, validation with third parties, deep analysis of prioritized problems)
 business process analysis
@@ -55,33 +55,38 @@ validation of the document “economic and management model of governmental proc
 technological sphere and system architecture
 post validation with third parties
 
-1.3 Development of concept-model Opened Procurement 3.0
+**1.3 Development of concept-model Opened Procurement 3.0**
 analysis of international expertise in line with governmental procurement
 development of general system concept-model (preparation for development, initial stage of development, deep detalization of concept-model, finishing stage of development)
 concluding international conference 
 
-1.4. Gap analysis
+**1.4. Gap analysis**
 present system reflexy
 short description of planned situation (concept-model)
 gaps identification between two stages
 factor analysis: positive vs negative
 document draft validation with third parties
 
-1.5. Strategy development and roadmap of implementation
+**1.5. Strategy development and roadmap of implementation**
 transformation alternatives
 relevant strategy selection
 roadmap of activities
 action plan - stages
 document draft validation with third parties
 
-1.6. PR strategy of development - references
+**1.6. PR strategy of development - references**
 
 
-In the blockchain, assets are held by the owners of private keys, the cryptographic ‘identity’ created when a user first registers for the blockchain. The title deeds and identity documents proving ownership do not themselves need to be stored on the blockchain.
+**In the blockchain**, assets are held by the owners of private keys, the cryptographic ‘identity’ created when a user first registers for the blockchain. The title deeds and identity documents proving ownership do not themselves need to be stored on the blockchain.
 
-Demonstrating data ownership without revealing actual data: You can publicly reveal the digest and if conflict arises you can prove you had the data that generates the digest. Useful for copyrighted material, patents, etc.
+**Demonstrating data** ownership without revealing actual data: You can publicly reveal the digest and if conflict arises you can prove you had the data that generates the digest. Useful for copyrighted material, patents, etc.
 Document time stamping: You can prove certain data exists at a certain moment of time, certifying the existence of your document without the need of a central authority.
 Checking for document integrity: If you store a proof for your document and later re-upload it, the system will only recognize it if it is completely and fully the same document. The slightest change, and we'll recognize it is different, giving you the security that certified data can't be changed.
+
+**Cost savings** - This is the most obvious benefit. Because blockchain transactions don't require intermediaries, processes can be made more efficient and less expensive. There's no need for auditors or legal professionals to validate the authenticity of information, so those costs come out of the process.
+Security - The fewer participants there are in a transaction, less risk there is that something could go wrong. Handoff points are a prime vulnerability, and blockchain effectively eliminates them.
+
+
 
 ![](https://image.ibb.co/io94Tv/46.png)
 ![](https://image.ibb.co/gBcDMF/IDP_3.png)
