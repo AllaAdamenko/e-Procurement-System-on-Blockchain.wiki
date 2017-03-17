@@ -1,6 +1,20 @@
 Welcome to the e-Procurement-System-on-Blockchain wiki!
 
-7 Step approach
+One of the main philosophies behind Blockchain is decentralisation. Rather than trusting a single party, service provider to manage, store and produce data, blockchain is a peer-to-peer system with no central point of failure. It is an accessible public database of records and transactions distributed across the counterparts, who have an economic initiative to sustain the system.
+
+The idea is to give citizens or private statistical agencies the ability to certify data and actions during the administrative service provision. To reduce the risk of manipulation and erasing from the centralised register. As well to provide a completely new approach of private sector inclusion in the process and harvest the advantages of horizontal competition. 
+We offer a redesigned permission based approach of using distributed ledger technology for carrying majority of the administrative service in a scalable and self-sustainable ecosystem. Product is a Blockchain “As a service” that will allow digital notarisation, public records management, digital identity provision, and Entitlement Ledger record keeping for: 		
+
+Identities and Attestations: Birth, death and change of name certificates, marriage licenses, driving/vehicle licenses, voter registrations, health insurance cards, professional licenses, social security numbers.
+Ownerships: Land registries, property titles, academic credentials, vehicle registrations, and gun registrations.
+
+Every party in a blockchain network gets a "golden copy" of the document containing the embedded block. If the document changes, a new block is added and the revised file is synchronised throughout the network, a process that usually takes just seconds. As more changes are made, new blocks are added, forming a chain. That blockchain is both an audit trail and a version tracking system. Each block represents an earlier version of the document, enabling anyone to backtrack to see what was changed.
+
+Protocol is universal distributed ledger, permissioned blockchain where the public is allowed to participate and network nodes and participants are authenticated. Building the authorised ecosystem will provide the reputation layer, where each participating entity is an traceable, registered counterpart and is responsible for every carried transaction in the network. 
+
+
+**7 Step approach**
+
 1.  Problem identification – Initially, research and analysis are conducted to identify the problem. Once the problem is identified, the tasks are defined and project team is assigned respectively. Besides project team, with the use of crowdsourcing methodologies, different stakeholders are engaged in the working process. To illustrate, a project team consisting of 5 members can be assisted by 50 external contributors throughout the working process. 
 2.  Stakeholder identification and As Is analysis - In depth analyses of the current state of affairs and process streamlining.
 3.  Big picture development – Formation of the “big picture of tomorrow”. At this stage, vision and general concept is elaborated and presented to to stakeholders in several phases. After several discussions and receiving of feedback, Final big picture view is drafted.
