@@ -12,6 +12,14 @@ Every party in a blockchain network gets a "golden copy" of the document contain
 
 Protocol is universal distributed ledger, permissioned blockchain where the public is allowed to participate and network nodes and participants are authenticated. Building the authorised ecosystem will provide the reputation layer, where each participating entity is an traceable, registered counterpart and is responsible for every carried transaction in the network. 
 
+**The key advantage** is immutability, and getting a decentralized proof which can't be erased or modified by anyone (third parties or governments). Your document's existence is permanently validated by the blockchain even if any of the participating node is compromised or down, so you don't depend or need to trust any central authority.
+
+Reductions in departmental budgets for central and local government bodies alike: sweeping cuts, shrinking headcount and reduced services on the one hand or wholesale transformation of service delivery on the other.
+
+Blockchain would simultaneously provide enhanced security against fraud, increased resilience and improved transparency – since the historical transaction records could be read by the public. A blockchain could also help in resolving disputes over property ownership since each transaction would be verified and stored in the distributed ledger.
+
+Major benefit of using such distributed approach is the model of inclusion and redesign of the existing service provision ecosystem. Private entities participating in the administrative service delivery and building up additional proprietary level of applications that is more user oriented and self-sustainable due to the efficient economical model. 
+
 
 **7 Step approach**
 
