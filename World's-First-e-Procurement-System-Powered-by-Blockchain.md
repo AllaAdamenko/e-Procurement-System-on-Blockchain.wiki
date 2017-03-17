@@ -1,4 +1,4 @@
-Welcome to the e-Procurement-System-on-Blockchain wiki!
+![](https://image.ibb.co/io94Tv/46.png)Welcome to the e-Procurement-System-on-Blockchain wiki!
 
 eProcurements - Prozorro
 
